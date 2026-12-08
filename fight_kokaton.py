@@ -184,7 +184,7 @@ def main():
                txt = fonto.render("Game Over", True, (255, 0, 0))
                screen.blit(txt, [WIDTH//2-150, HEIGHT//2])
                pg.display.update()
-               time.sleep(5)
+               time.sleep(1)
                return
         
         for i, bomb in enumerate(bombs):
